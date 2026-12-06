@@ -146,6 +146,12 @@ section.tight {
 section.alt {
   background: var(--sand-soft);
 }
+/* Ab dem Steuertipp-Abschnitt bis zum Seitenende braucht es nicht mehr so viel
+   Luft zwischen den Abschnitten wie im Inhaltsbereich darüber. */
+section:has(.protect-box),
+section:has(.protect-box) ~ section {
+  padding: var(--space-xl) 0;
+}
 .section-head {
   max-width: 62ch;
   margin-bottom: var(--space-lg);
@@ -168,14 +174,12 @@ section.alt {
   gap: var(--space-2xl);
   align-items: start;
 }
-.detail-block + .detail-block {
-  margin-top: var(--space-2xl);
-}
-.detail-block + .detail-text {
-  margin-top: var(--space-2xl);
-}
+.detail-block + .detail-block,
+.detail-block + .detail-text,
 .detail-text + .detail-block {
-  margin-top: var(--space-2xl);
+  margin-top: var(--space-xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--line);
 }
 .detail-block.reverse .detail-media {
   order: 2;
