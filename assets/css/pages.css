@@ -195,6 +195,8 @@ section:has(.protect-box) ~ section {
 }
 .detail-text + .detail-text {
   margin-top: var(--space-xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--line);
 }
 .topic-block {
   margin-top: var(--space-xl);
